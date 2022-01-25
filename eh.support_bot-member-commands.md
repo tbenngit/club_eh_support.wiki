@@ -6,7 +6,10 @@ Here's the rundown on how to use the discord bot. "eh.support_bot"
 
 ### `!help`
 Description:
-* Type `!help` into the channel `server-and-bot-clutter`. The bot will DM you with available commands based on your roles.
+* Type `!help` into the channel `server-and-bot-clutter`. 
+* **OR** Type `!help` to the bot in a DM.
+
+The bot will DM you with available commands based on your roles.
 
 
 ***
